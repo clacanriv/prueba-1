@@ -1,0 +1,28 @@
+import pandas as pd
+
+# Crear la plantilla del dataset
+data = {
+    "ID": [1, 2],
+    "Medio": ["Cine", "Literatura"],
+    "Título": ["La ciénaga", "El núcleo del disturbio"],
+    "Autor/Director": ["Martel, Lucrecia", "Valenzuela, Samanta"],
+    "Año": [2001, 2002],
+    "Género": ["Drama", "Relatos"],
+    "Motivos siniestros": ["cuerpo, casa, repetición", "doble, cuerpo, espacio cerrado"],
+    "Técnica estética": ["plano fijo, atmósfera opresiva", "narración fragmentada"],
+    "Tema central": ["decadencia familiar", "violencia subterránea"],
+    "Comentarios analíticos": [
+        "Atmósfera como manifestación de lo siniestro. Cuerpo como síntoma.",
+        "Lo doméstico como amenaza. Reiteración de cuerpos liminales."
+    ],
+    "Cruce sugerido": [
+        "Comparar con 'El núcleo del disturbio' (Valenzuela)",
+        "Comparar con 'La ciénaga' (Martel)"
+    ]
+}
+
+# Crear DataFrame
+df = pd.DataFrame(data)
+
+# Guardar como archivo Excel
+df.to_excel("bitacora_siniestro_template.xlsx", index=False)
